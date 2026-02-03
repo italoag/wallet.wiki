@@ -1,7 +1,7 @@
-# Wallet-Java Repository Overview
+# Wallet Repository Overview
 
 ## Purpose
-The `wallet-java` repository is a comprehensive cryptocurrency wallet management system built with Java and Spring Boot. It provides a secure, scalable, and observable platform for managing digital wallets, handling cryptocurrency transactions, and ensuring secure operations through a domain-driven design architecture. The system supports multiple blockchain networks, token management, user authentication, and integrates with Hardware Security Modules (HSM) for secure key management.
+The `wallet` is a comprehensive cryptocurrency wallet management system built with Java and Spring Boot. It provides a secure, scalable, and observable platform for managing digital wallets, handling cryptocurrency transactions, and ensuring secure operations through a domain-driven design architecture. The system supports multiple blockchain networks, token management, user authentication, and integrates with Hardware Security Modules (HSM) for secure key management.
 
 ## End-to-End Architecture
 
