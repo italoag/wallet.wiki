@@ -44,14 +44,27 @@ graph TB
     
     TokenRepo --> TokenCreated
     TokenBalanceRepo --> BalanceChanged
-    
+
+    %% Base visual styles
     classDef model fill:#e1f5fe,stroke:#01579b
     classDef repo fill:#f3e5f5,stroke:#4a148c
     classDef event fill:#e8f5e8,stroke:#1b5e20
-    
+
     class Token,TokenBalance,WalletToken model
     class TokenRepo,TokenBalanceRepo,WalletTokenRepo repo
     class TokenCreated,BalanceChanged event
+
+    %% FORCE text color + bold (GitHub-safe)
+    style Token color:#000,font-weight:bold
+    style TokenBalance color:#000,font-weight:bold
+    style WalletToken color:#000,font-weight:bold
+
+    style TokenRepo color:#000,font-weight:bold
+    style TokenBalanceRepo color:#000,font-weight:bold
+    style WalletTokenRepo color:#000,font-weight:bold
+
+    style TokenCreated color:#000,font-weight:bold
+    style BalanceChanged color:#000,font-weight:bold
 ```
 
 ### Module Dependencies
@@ -83,9 +96,9 @@ graph LR
     AMR -.-> CER
     ID -.-> AMR
     
-    classDef current fill:#bbdefb,stroke:#0d47a1
-    classDef dependency fill:#c8e6c9,stroke:#2e7d32
-    classDef implementation fill:#ffecb3,stroke:#ff8f00
+    classDef model fill:#e1f5fe,stroke:#01579b,color:#000
+    classDef repo fill:#f3e5f5,stroke:#4a148c,color:#000
+    classDef event fill:#e8f5e8,stroke:#1b5e20,color:#000
     
     class AMR current
     class DM,DE,CER dependency
